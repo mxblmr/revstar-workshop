@@ -35,12 +35,15 @@ Write three versions of the first line. Keep the body the same.
 
 ## Step 4. Hand back
 
-The ad, the three first lines, and under each claim the file and line it
-comes from. Then the one sentence the landing page has to repeat.
+Save the ad to `./ads/<angle>/ad.md`: the ad, the three first lines, and
+under each claim the file and line it comes from. Then the one sentence the
+image and the landing page have to repeat.
+
+Nothing is uploaded to an ad platform. It is a file on my laptop.
 
 ## Rules
 
 - One pain per ad. A second pain is a second ad.
 - If the files cannot support the claim the angle needs, stop and tell me
   which file is missing what.
-- Next: `match-page`.
+- Next: `make-ad-image`, then `match-page`.

@@ -1,6 +1,6 @@
 ---
 name: match-page
-description: Write the top of the landing page so it repeats the ad's promise in the same words, then shows one proof and one button. Use for "write the landing page for this ad", "does my page match my ad", or the "The page repeats the ad" slide. Inbound.
+description: Write the top of the landing page as one HTML file on the laptop, so it repeats the ad's promise in the same words, then shows one proof and one button. Use for "write the landing page for this ad", "does my page match my ad", or the "The page repeats the ad" slide. Inbound.
 ---
 
 # Match the page to the ad
@@ -36,13 +36,21 @@ Only what is visible before scrolling:
 If I gave you an existing page, show its current top next to your version
 and name the three biggest differences.
 
-## Step 4. Hand back
+## Step 4. Build the file
 
-The four elements, the test results, and what is missing from `proof.md`
-if no proof fit.
+Write the top of the page as one self-contained HTML file,
+`./pages/<angle>.html`: styles inside the file, no external scripts, readable
+on a phone. Use the colours and fonts from `voice.md` if it has them. Tell
+me to open it in my browser.
+
+## Step 5. Hand back
+
+The file, the four elements, the test results, and what is missing from
+`proof.md` if no proof fit.
 
 ## Rules
 
-- Do not publish or edit a live page. Hand me the text.
+- The page stays a file on my laptop. Do not publish it or edit a live
+  page. Publishing is a separate step: `publish-page`.
 - If there is no proof in the files, leave the proof slot empty and say so.
 - Next: launch, then `read-the-angle`.
