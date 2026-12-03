@@ -1,12 +1,9 @@
 ---
 name: write-cold-email
-description: Write the first cold email of a sequence from the context layer, with Kyle Norton's structure. A fixed skeleton with a few blanks filled per account: a first line that breaks the pattern, a relevance line picked from a short menu you wrote yourself, one thing that teaches them about their business, and a low-friction close. Treats email as brand awareness that warms up the phone, not as a reply machine. Use for "write my cold email", "draft the first email", or the step on the "Short, no pitch, one proof" slide. Basic track.
+description: Write the first cold email of a sequence from the context layer, with a best-practice structure. A fixed skeleton with a few blanks filled per account: a first line that breaks the pattern, a relevance line picked from a short menu you wrote yourself, one thing that teaches them about their business, and a low-friction close. Treats email as brand awareness that warms up the phone, not as a reply machine. Use for "write my cold email", "draft the first email", or the step on the "Fixed frame, filled blanks" slide. Basic track.
 ---
 
 # Write the first cold email
-
-Source for the structure: Kyle Norton on Mark Roberge's *The Science of
-Scaling*, November 2026.
 
 ## What email is for now
 
@@ -24,7 +21,7 @@ So every email teaches something. None of them begs for 15 minutes.
 ## Why not just ask the AI for an email
 
 "Write me a cold email for this person" produces AI slop: the same
-rhythms and words everyone now spots and deletes. Kyle's fix is to keep the
+rhythms and words everyone now spots and deletes. The fix is to keep the
 **structure fixed** and let the AI fill in **only the blanks**, picking from
 language you wrote yourself.
 
