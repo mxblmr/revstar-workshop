@@ -56,10 +56,22 @@ After the workshop:
 
 ## Outbound (part 3)
 
-The outbound skills from the deck (`build-test-list`, `reframe-offer`,
-`write-cold-email`, `read-the-round`, `find-10x-clients`,
-`find-pain-signal`, `join-sources`, `what-they-steal`) are being reviewed
-and will be added here.
+Basic, when you do not have enough context yet:
+
+| Skill | What you get |
+|---|---|
+| `build-test-list` | a creative source for about 3,000 accounts, 6 to 8 filters, no enrichment yet |
+| `reframe-offer` | an offer that makes one of the four B2B promises |
+| `write-cold-email` | the first email, best practice: a fixed skeleton, blanks filled per account, and the phone opener |
+
+Advanced, once you have learned:
+
+| Skill | What you get |
+|---|---|
+| `find-10x-clients` | the clients fastest to close with the highest LTV for the CAC, and what they shared before buying |
+| `find-pain-signal` | one signal only the pain produces, or 10 experiments with sources you can scrape |
+| `join-sources` | the pieces joined, cleaned and shaped into a database ready to enrich |
+| `what-they-steal` | a 10-question interview about your customers, then 10 experiments |
 
 ## In every skill
 
