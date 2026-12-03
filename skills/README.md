@@ -62,7 +62,7 @@ Basic, when you do not have enough context yet:
 |---|---|
 | `build-test-list` | a creative source for about 3,000 accounts, 6 to 8 filters, no enrichment yet |
 | `reframe-offer` | an offer that makes one of the four B2B promises |
-| `write-cold-email` | the first email of the sequence, with an A/B test on the ask |
+| `write-cold-email` | the first email, Kyle Norton style: a fixed skeleton, blanks filled per account, and the phone opener |
 
 Advanced, once you have learned:
 
