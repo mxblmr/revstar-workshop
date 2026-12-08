@@ -1,22 +1,16 @@
 ---
 name: write-message
-description: Write the first outbound message from the context layer, once, then spin it into the channel you use: a cold call script, a cold email, a LinkedIn note or DM, a letter. A fixed skeleton with a few blanks filled per account: a line about them, a problem picked from a short menu you wrote yourself, one thing that teaches them something, and a low-friction ask. Use for "write my cold email", "write my cold call script", "write a LinkedIn message", or the step on the "Fixed frame, filled blanks" slide. Basic track.
+description: Write the first outbound message from the context layer, once, then spin it into the channel you use: a cold call script, a cold email, a LinkedIn note or DM, a letter. A fixed skeleton with a few blanks filled per account: a line about them, a problem picked from a short menu you wrote yourself, one thing that teaches them something, and an interest-based ask. Use for "write my cold email", "write my cold call script", "write a LinkedIn message", or the step on the "Fixed frame, filled blanks" slide. Basic track.
 ---
 
 # Write the first message, then spin it per channel
 
-## What outbound is for now
+## What the message is for
 
-Replies to cold email are low and getting lower. Expect few. In 2026 a cold
-email does two jobs:
-
-1. **Brand awareness.** Each useful email makes the name familiar. People
-   like what they have seen before, so the call, the letter or the ad that
-   comes next lands warmer.
-2. **The messaging.** The lines you write here are the same lines a rep says
-   on the phone and the same lines on the letter. Get them right once.
-
-So every email teaches something. None of them begs for 15 minutes.
+The lines you write here are the same lines a rep says on the phone, on
+LinkedIn and on a letter. Get them right once. The structure: context about
+them, a problem specific enough to sting, one sentence of solution, then an
+interest-based ask.
 
 ## Why not just ask the AI for a message
 
@@ -31,7 +25,8 @@ Read `./gtm-context/icp.md` and `./gtm-context/positioning.md`. Read
 `offer.md`, `proof.md`, `voice.md` and call notes in `./sources/` only if
 they exist. Never stop for a missing file: ask me at most 3 questions in
 one message (the offer in one sentence, one customer we may name, words we
-never say), then go on. Never guess a fact.
+never say), then go on. But stop when a claim or the offer is contradicted
+by another file, and say which. Never guess a fact.
 
 Ask me which channel I use most: cold calls, email, LinkedIn, letters.
 
@@ -59,17 +54,18 @@ Write the message once, as four parts. Every channel reuses it. The words in eac
    them, specific, and nothing like the emails they get every day. No "I
    hope you are well", no "my name is", no pitch. Write two or three
    pattern-breaking openers with a `[blank]` for the account detail.
-2. **Relevance to a problem.** A fixed frame, with one blank. For example:
-   "Wanted to let you know about a tool `[customers like you]` use for
-   `[problem]`." The `[problem]` is **picked from a menu**, not written
-   fresh (Step 2).
+2. **The problem.** A fixed frame, with blanks: "Most `[peers like them]`
+   we talk to `[problem, in a customer's words]`. `[A customer we may name]`
+   uses us to `[one sentence: we do X so it goes away]`." The `[problem]` is
+   **picked from the menu** (Step 2), not written fresh. If the account
+   shows no sign of that problem, pick another line or skip the account.
 3. **Teach them something.** One thing about their business they may not
    know, tied to the problem we solve. It comes from what is public about
    them, combined with what we know about the market and our customers.
    Where it helps, say it in someone else's voice: an expert, a study, a
    peer the buyer respects. It reads less like we are talking our own book.
-4. **A low-friction close.** No meeting request. A small yes, or nothing at
-   all: a link they can use without writing back.
+4. **An interest-based ask.** Not a meeting request: "Open to taking a
+   look?" or "Worth a look?". One question they can answer in one word.
 
 Limits:
 

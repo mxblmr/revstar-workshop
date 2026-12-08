@@ -13,8 +13,10 @@ reason to reply.
 
 Read `./gtm-context/icp.md` and `positioning.md`. Read any other file only
 if it exists. Never stop for a missing file: ask me at most 3 questions in
-one message, then go on. Never guess a fact. In the workshop, do the small
-version (noted in each step); the full version is homework.
+one message, then go on. But stop when the input this skill depends on
+(the signal, the offer, a claim) is not agreed or is contradicted by
+another file or skill, and say which. Never guess a fact. In the workshop,
+keep it small: one account, at most 3 options; the rest is homework.
 
 ## The test
 
@@ -52,7 +54,9 @@ stranger would hear first.
 Then give a verdict in one line:
 
 - **Passes**: it promises new money, or a saving large enough to pass the bar
-  above, and the files hold a number for it. Say whether that number is a customer result or only our price math; price math is marked 'unverified'.
+  above, and a customer result backs the number. If the only number is our
+  own price math, the verdict is **not proven yet**: name the customer who
+  could confirm it, and go to Step 3.
 - **Does not pass**: it promises reduced risk, a small saving, or nothing a
   stranger can measure.
 

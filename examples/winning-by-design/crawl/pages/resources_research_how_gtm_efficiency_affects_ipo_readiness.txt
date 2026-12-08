@@ -1,0 +1,184 @@
+URL: https://winningbydesign.com/resources/research/how-gtm-efficiency-affects-ipo-readiness/
+TITLE: How GTM Efficiency Affects IPO Readiness | Winning by Design Research
+
+-
+
+-
+
+-
+
+-
+
+How GTM Efficiency Affects IPO Readiness | Winning by Design Research
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+DECEMBER 9: Jacco unpacks the system behind The 3X Seller . Register for the webinar here . ✕
+
+Skip to content
+
+Back to all Research
+
+Research Expansion Impact
+
+# How GTM Efficiency Affects IPO Readiness
+
+If you’re planning an IPO, growth alone is no longer enough. This research shows how declining GTM efficiency—not market conditions—is the primary risk to IPO readiness in today’s SaaS landscape. Using data from 72 public SaaS companies, it explains why Lean Revenue Production is now the defining factor for sustainable valuation and long-term success.
+
+Download [PDF: https://winningbydesign.com/wp-content/uploads/2024/07/WbD-Research_How-GTM-Efficiency-Affects-IPO-Readiness-5.pdf]
+Send to Colleague
+
+#### Please provide the following information to download the full resource
+
+The resource will download to your device upon submission.
+
+#### Send to Colleague
+
+We’ll email your colleague a link to this resource with your name included.
+
+## Summary
+
+This research analyzes GTM efficiency across 72 public SaaS companies to explain why many IPO-ready firms are stalling despite strong products and market demand. It introduces GTM Efficiency as a critical metric—measuring sales and marketing spend relative to Net New ARR—and shows how prolonged inefficiency signals an unsustainable revenue model. Drawing on Lean Manufacturing principles, the paper reframes go-to-market as a Lean Revenue Factory , where each GTM motion operates as a measurable production line. By combining the Bowtie data model, closed-loop experimentation, and process-first design, the research outlines how companies can restore growth, reduce cost, and achieve the predictability required for IPO readiness in a post–Growth-At-All-Costs world.
+Best For
+
+-
+
+CEOs & Founders preparing for IPO or late-stage scale
+
+-
+
+CFOs & Finance Leaders responsible for efficiency, predictability, and valuation
+
+-
+
+CROs & GTM Leaders addressing declining conversion rates and rising CAC
+
+-
+
+RevOps & Strategy teams building standardized GTM data models
+
+-
+
+Boards & Public-market investors evaluating GTM durability and execution risk
+
+Key Takeaways
+
+-
+
+Since 2022, SaaS growth rates have halved while GTM costs have nearly doubled
+
+-
+
+A GTM Efficiency Factor above 200% for multiple quarters signals an unsustainable model
+
+-
+
+Only ~10% of public SaaS companies operate below the 100% GTM efficiency benchmark
+
+-
+
+Growth-at-All-Costs (GAAC) created an inefficiency spiral that no longer works
+
+-
+
+Revenue must be treated like a factory , with GTM motions as production lines
+
+-
+
+Lean Revenue Production prioritizes efficiency, quality (impact), and durability
+
+-
+
+The Bowtie provides a standardized data model to measure each GTM independently
+
+-
+
+Process first, AI second : automation only works once GTM processes are proven
+
+### Overview
+
+FORMAT
+PDF (21 Pages)
+READ TIME
+30-35 MInutes
+AUTHORS
+Jacco van der Kooij, Dave Boyce
+PUBLISHED
+July 30, 2024
+
+Download [PDF: https://winningbydesign.com/wp-content/uploads/2024/07/WbD-Research_How-GTM-Efficiency-Affects-IPO-Readiness-5.pdf]
+Send to Colleague
+
+## Related Research
+
+Growth Institute Research Research Awareness Education Expansion Impact Onboard Selection
+
+### From 10X Engineer to 3X Seller
+
+November 2026
+
+Read more
+
+Growth Institute Research Research Awareness
+
+### Applying Compounding Growth Loops To Awareness
+
+September 2026
+
+Read more
+
+Growth Institute Research Research Awareness Education Expansion Impact Onboard Selection
+
+### Don’t Rip And Replace The Stack. Stitch It Together.
+
+June 2026
+
+Read more
+
+Show More Resources
+
+## Talk with a GTM expert about your growth
+
+We’ll help you understand what’s blocking predictable revenue and recommend the best path forward for your team. 1 (415) 484-8992
+
+-
+
+Get clarity on the root causes slowing your growth
+
+-
+
+Understand which GTM improvements will deliver the biggest impact
+
+-
+
+Explore pricing, timelines, and the right engagement for your goals
+
+4.8 / 5 stars by 750+ customers
