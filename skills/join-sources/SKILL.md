@@ -18,8 +18,10 @@ a count you trust.
 
 Read `./gtm-context/icp.md` and `positioning.md`. Read any other file only
 if it exists. Never stop for a missing file: ask me at most 3 questions in
-one message, then go on. Never guess a fact. In the workshop, do the small
-version (noted in each step); the full version is homework.
+one message, then go on. But stop when the input this skill depends on
+(the signal, the offer, a claim) is not agreed or is contradicted by
+another file or skill, and say which. Never guess a fact. In the workshop,
+keep it small: one account, at most 3 options; the rest is homework.
 
 ## Step 1. Read
 

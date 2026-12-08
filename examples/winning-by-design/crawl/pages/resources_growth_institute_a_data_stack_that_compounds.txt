@@ -1,0 +1,156 @@
+URL: https://winningbydesign.com/resources/growth-institute/a-data-stack-that-compounds/
+TITLE: A Data Stack That Compounds | Winning by Design Growth Institute Research
+
+-
+
+-
+
+-
+
+-
+
+A Data Stack That Compounds | Winning by Design Growth Institute Research
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+DECEMBER 9: Jacco unpacks the system behind The 3X Seller . Register for the webinar here . ✕
+
+Skip to content
+
+Back to all Growth Institute Research
+
+Growth Institute Research Research Awareness Education Expansion Impact Onboard Selection
+
+# A Data Stack That Compounds
+
+Most boards trust the metrics at the top of the stack. They have never asked what is underneath them.
+
+Download [PDF: https://winningbydesign.com/wp-content/uploads/2026/06/GI-Data-Stack-2026-4.pdf]
+Send to Colleague
+
+#### Please provide the following information to download the full resource
+
+The resource will download to your device upon submission.
+
+#### Send to Colleague
+
+We’ll email your colleague a link to this resource with your name included.
+
+## Summary
+
+Every board metric, growth rate, LTV:CAC, Rule of 40, is computed from something. But in most recurring revenue businesses, the layers beneath those metrics are incomplete, disconnected, and built by accident. This working paper introduces the Data Stack: a five-layer architecture that connects raw customer journey data to the investor metrics boards rely on. When any layer is missing, the layers above it lose their foundation. In the age of AI, that gap is no longer survivable. AI does not flag incomplete data. It builds a confident strategy on top of it. This paper explains why hollow stacks break under AI-speed operations, and what it takes to fix them from the bottom up.
+Best For
+
+- CEOs & Founders operating at scale who trust investor metrics but have never audited what produces them
+
+- CROs & Revenue Leaders managing disconnected GTM motions without a shared data model underneath
+
+- CFOs & FP&A Leaders who maintain Layer 3 in a spreadsheet that one person owns and no system connects
+
+- RevOps & GTM Architects standardizing measurement across sales, marketing, and customer success
+
+- VP of Growth candidates and operators being asked to own a stack that was never designed
+
+- Board Members & Investors evaluating companies using composite metrics built on incomplete foundations
+
+Key Takeaways
+
+- Business metrics exist in five layers. Remove one and everything above it loses its foundation
+
+- Most companies operate from Layer 4 without knowing whether Layers 0 through 3 exist
+
+- A hollow data stack does not stop AI. It gives AI something to confidently get wrong
+
+- AI agent sprawl is the new SaaS tool sprawl, but faster, cheaper, and far harder to audit
+
+- Growth stops being probabilistic when lower layers collapse everything into a single point estimate
+
+- The fix does not require starting over. It requires completing each layer in sequence, bottom up
+
+### Overview
+
+FORMAT
+PDF (9 Pages)
+READ TIME
+5-7 Minutes
+AUTHORS
+Jacco van der Kooij
+PUBLISHED
+May 1, 2026
+
+Download [PDF: https://winningbydesign.com/wp-content/uploads/2026/06/GI-Data-Stack-2026-4.pdf]
+Send to Colleague
+
+## Related Growth Institute Research
+
+Growth Institute Research Research Awareness Education Expansion Impact Onboard Selection
+
+### From 10X Engineer to 3X Seller
+
+November 2026
+
+Read more
+
+Growth Institute Research Research Awareness
+
+### Applying Compounding Growth Loops To Awareness
+
+September 2026
+
+Read more
+
+Growth Institute Research Research Awareness Education Expansion Impact Onboard Selection
+
+### Don’t Rip And Replace The Stack. Stitch It Together.
+
+June 2026
+
+Read more
+
+Show More Resources
+
+## Talk with a GTM expert about your growth
+
+We’ll help you understand what’s blocking predictable revenue and recommend the best path forward for your team. 1 (415) 484-8992
+
+-
+
+Get clarity on the root causes slowing your growth
+
+-
+
+Understand which GTM improvements will deliver the biggest impact
+
+-
+
+Explore pricing, timelines, and the right engagement for your goals
+
+4.8 / 5 stars by 750+ customers

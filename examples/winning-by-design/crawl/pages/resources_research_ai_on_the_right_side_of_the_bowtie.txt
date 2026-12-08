@@ -1,0 +1,212 @@
+URL: https://winningbydesign.com/resources/research/ai-on-the-right-side-of-the-bowtie/
+TITLE: AI on the Right Side of the Bowtie | Winning by Design Research
+
+-
+
+-
+
+-
+
+-
+
+AI on the Right Side of the Bowtie | Winning by Design Research
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+DECEMBER 9: Jacco unpacks the system behind The 3X Seller . Register for the webinar here . ✕
+
+Skip to content
+
+Back to all Research
+
+Research Expansion Impact Onboard
+
+# AI on the Right Side of the Bowtie
+
+This research brief explores how AI is transforming onboarding, adoption, retention, and expansion into proactive revenue engines. It shows why traditional health scoring and usage-based models fail to predict expansion—and how AI finally makes expansion visible, measurable, and actionable. The brief provides a practical framework for executives looking to architect predictable post-sale growth.
+
+Download [PDF: https://winningbydesign.com/wp-content/uploads/2026/01/Research-Brief-AI-on-the-Right-Side-of-the-Bowtie-2-2.pdf]
+Send to Colleague
+
+#### Please provide the following information to download the full resource
+
+The resource will download to your device upon submission.
+
+#### Send to Colleague
+
+We’ll email your colleague a link to this resource with your name included.
+
+## Summary
+
+This research brief examines how AI is reshaping the right side of the Bowtie—onboarding, adoption, retention, and expansion—by turning unstructured customer data into expansion signals. Drawing on research conducted in Q2 2025 and validation across eleven AI-for-CS vendors, the brief explains why legacy health scoring models fail and how AI unlocks expansion by interpreting stakeholder sentiment, conversation data, product usage, and business context together. It introduces a maturity model from reactive to autonomous AI agents, outlines where expansion signals surface earliest, and provides a practical, phased roadmap for implementing AI as a revenue engine rather than a cost-saving tool.
+Best For
+
+-
+
+CEOs and founders scaling beyond $10M ARR where expansion drives future growth
+
+-
+
+CROs, COOs, and revenue leaders seeking predictable Net Revenue Retention
+
+-
+
+Customer Success and Account Management leaders shifting from retention to growth
+
+-
+
+RevOps and CS Ops leaders architecting signal-driven post-sale systems
+
+-
+
+B2B SaaS companies struggling to identify expansion opportunities early
+
+-
+
+Organizations evaluating AI beyond task automation in post-sale motions
+
+Key Takeaways
+
+-
+
+Expansion revenue is the primary growth lever once ARR exceeds ~$10M.
+
+-
+
+Traditional health scoring fails because it ignores context and intent.
+
+-
+
+AI reveals expansion readiness by analyzing unstructured data at scale.
+
+-
+
+Expansion happens when Impact is identified and amplified.
+
+-
+
+The strongest results come from prescriptive and autonomous AI agents.
+
+-
+
+Post-sale AI works best when treated as a strategic partner, not a tool.
+
+Vendors Covered
+
+- Aficio
+
+- ChurnZero
+
+- Cust
+
+- DIVACS
+
+- FunnelStory
+
+- Gainsight PX
+
+- OnRamp
+
+- Radiant Point (Sky)
+
+- Sunrise AI
+
+- Totango
+
+- Upollo
+
+- UserGuiding
+
+### Additional Resources
+
+Watch this brief summary video from the authors of the research.
+
+Send to Colleague
+
+### Overview
+
+FORMAT
+PDF (21 Pages)
+READ TIME
+35-40 Minutes
+AUTHORS
+David Gordillo, David Ellin
+PUBLISHED
+May 14, 2025
+
+Download [PDF: https://winningbydesign.com/wp-content/uploads/2026/01/Research-Brief-AI-on-the-Right-Side-of-the-Bowtie-2-2.pdf]
+Send to Colleague
+
+## Related Research
+
+Growth Institute Research Research Awareness Education Expansion Impact Onboard Selection
+
+### From 10X Engineer to 3X Seller
+
+November 2026
+
+Read more
+
+Growth Institute Research Research Awareness
+
+### Applying Compounding Growth Loops To Awareness
+
+September 2026
+
+Read more
+
+Growth Institute Research Research Awareness Education Expansion Impact Onboard Selection
+
+### Don’t Rip And Replace The Stack. Stitch It Together.
+
+June 2026
+
+Read more
+
+Show More Resources
+
+## Talk with a GTM expert about your growth
+
+We’ll help you understand what’s blocking predictable revenue and recommend the best path forward for your team. 1 (415) 484-8992
+
+-
+
+Get clarity on the root causes slowing your growth
+
+-
+
+Understand which GTM improvements will deliver the biggest impact
+
+-
+
+Explore pricing, timelines, and the right engagement for your goals
+
+4.8 / 5 stars by 750+ customers

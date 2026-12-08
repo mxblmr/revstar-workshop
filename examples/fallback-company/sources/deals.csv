@@ -1,0 +1,31 @@
+account,employees,city,first_touch,closed,outcome,mrr_cad,billing,still_paying,churn_date,source,touches,notes
+Lumen Ledger,168,Montréal,2025-02-03,2025-02-19,won,2090,annual,yes,,fractional COO referral,3,Crossed 150 employees Dec 2024. New COO started Nov 2024 and is the buyer. Product company with salaried staff.
+Pivotry,142,Montréal,2025-03-10,2025-03-31,won,1710,annual,yes,,inbound: meeting tax calculator,4,Crossed 120 employees Nov 2024. New Chief of Staff started Jan 2025 and is the buyer. Salaried staff.
+Brightwire Software,205,Laval,2025-04-01,2025-04-22,won,2660,monthly,yes,,inbound: meeting tax calculator,3,Crossed 200 employees Mar 2025. New COO started Feb 2025. Salaried staff.
+Northpaw Health,131,Ottawa,2025-04-14,2025-05-02,won,1615,annual,yes,,fractional COO referral,2,Crossed 120 employees Feb 2025. New COO started Mar 2025. Salaried staff.
+Granite Mutual Insurance,2400,Toronto,2025-01-20,2025-04-30,won,16200,annual,yes,,outbound email,14,CIO-led. Security review then procurement then legal. No leadership change.
+Hourglass Advisory,34,Québec,2025-02-11,2025-03-28,won,420,monthly,no,2025-09-30,outbound email,9,Consultancy that bills by the hour. No leadership change.
+Tandem Payroll,188,Sherbrooke,2025-05-05,2025-05-23,won,2280,monthly,yes,,fractional COO referral,3,Crossed 180 employees Apr 2025. New Chief of Staff started Mar 2025. Salaried staff.
+Borealis Telecom,3100,Montréal,2025-03-03,2025-06-13,won,12150,monthly,yes,,trade show,11,CIO. Pilot with three teams before any contract. No leadership change.
+Quorum Robotics,236,Québec,2025-06-02,2025-06-20,won,3040,annual,yes,,inbound: meeting tax calculator,4,Crossed 230 employees May 2025. New COO started Apr 2025. Salaried staff.
+Pixel & Pint,22,Toronto,2025-05-12,2025-07-04,won,280,monthly,no,2025-12-31,paid ads: Kill 30% of your meetings,8,Creative agency that bills by the hour. No leadership change.
+Ottercraft Software,140,Kingston,2025-07-07,2025-08-29,won,1710,monthly,yes,,paid ads: Kill 30% of your meetings,8,Crossed 140 employees Jun 2025. Same CEO and ops lead for five years. No new COO.
+Cedarline Credit Union,1600,Ottawa,2025-04-07,2025-08-15,won,10800,annual,yes,,outbound email,16,CIO and CISO. Formal RFP with three vendors. No leadership change.
+Gridlock Games,95,Gatineau,2025-08-04,2025-09-26,won,1140,monthly,no,2026-03-31,paid ads: Kill 30% of your meetings,10,Founder-led for four years. No COO. Usage dropped after month three.
+Driftline Travel Tech,126,Montréal,2025-09-01,2025-09-17,won,1520,monthly,yes,,fractional COO referral,2,Crossed 120 employees Jul 2025. New COO started Jun 2025. Salaried staff.
+Stratus Retail Group,1150,Mississauga,2025-08-11,2025-10-24,won,9450,monthly,yes,,trade show,12,VP of IT. Six-week pilot then procurement. No leadership change.
+Tiny Tower Labs,12,Montréal,2025-10-06,2025-11-14,won,168,monthly,yes,,paid ads,7,12 people. Curious founder. Few recurring meetings.
+Maplebyte Analytics,154,Toronto,2025-10-13,2025-10-31,won,1900,annual,yes,,paid ads: Just hired a COO?,3,Crossed 150 employees Sep 2025. New COO started Aug 2025. Salaried staff.
+Hearthstack,197,Montréal,2025-11-03,2025-11-21,won,2470,annual,yes,,fractional COO referral,3,Crossed 190 employees Oct 2025. New Chief of Staff started Sep 2025. Salaried staff.
+Vellum Foods,900,Toronto,2025-09-15,2026-01-16,won,8640,monthly,no,2026-07-31,outbound email,13,CIO. Parent company later mandated its own meeting tool. No leadership change.
+Cobalt Kiwi,175,Québec,2026-01-12,2026-01-30,won,2185,annual,yes,,fractional COO referral,4,Crossed 170 employees Nov 2025. New Chief of Staff started Oct 2025. Salaried staff.
+Two Guys and a Laptop,4,Laval,2025-03-03,2025-04-11,lost,,,,,paid ads: Kill 30% of your meetings,6,4 people. Said price. Then said their only recurring meeting is lunch.
+Billable & Sons Consulting,60,Toronto,2025-04-07,2025-05-30,lost,,,,,outbound email,8,Consultancy that bills by the hour. Meetings with clients are the product. No leadership change.
+Monolith Manufacturing,2800,Montréal,2025-05-05,2025-08-29,lost,,,,,trade show,15,CIO. Procurement chose the note-taker in their office suite.
+Nimbus Nine,18,Ottawa,2025-06-09,2025-07-11,lost,,,,,paid ads,5,18 people. No recurring meetings worth the name.
+Cadence Creative Agency,45,Sherbrooke,2025-07-14,2025-08-22,lost,,,,,outbound email,7,Agency that bills by the hour. Internal meetings fill the timesheets. No leadership change.
+Sprocket Studio,9,Hamilton,2025-08-18,2025-09-19,lost,,,,,paid ads,6,9 people. Founder said "we are the meeting".
+Lakeshore Provincial Insurance,1900,Toronto,2025-09-08,2025-12-12,lost,,,,,outbound email,14,CIO. Security review stalled after three rounds. Chose a competitor.
+Quill & Quorum Law,70,Québec,2025-10-20,2025-11-14,lost,,,,,paid ads,4,Law firm that bills by the hour. No leadership change.
+Steady State Software,160,Montréal,2025-11-10,2025-12-19,lost,,,,,outbound email,9,160 employees. Same leadership team for six years. No new COO.
+Treehouse Tutors,14,Mississauga,2026-01-05,2026-02-06,lost,,,,,paid ads,5,14 people. Asked if Neil could attend the founder's dentist appointment.
