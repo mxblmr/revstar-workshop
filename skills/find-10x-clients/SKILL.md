@@ -26,10 +26,12 @@ deals. For each deal I need:
 | Touches, calls or meetings before close | acquisition cost |
 
 Billing beats the CRM stage. If I can give you who is still paying, use it.
+Past "won" deals are often not real wins. Rank proof by money: paid >
+paid pilot > signed, not paid > free trial.
 
-If acquisition cost per deal is not tracked, ask me for the cost per
-channel (spend, rep time, tools) over the same period, and split it across
-the deals from that channel. Say it is an estimate.
+Ask me for CAC once. If I know it, use it. If I don't, do not block on it:
+use touches before close as the stand-in for cost. A deal won in 3 touches
+cost less than one that took 15. Say it is an estimate.
 
 ## Step 2. Three numbers per won deal
 
@@ -38,14 +40,14 @@ the deals from that channel. Say it is an estimate.
 2. **Lifetime value (LTV):** what the account has paid, plus what it is
    likely to pay. Monthly revenue × months they stay. If they are still
    paying, use the average lifetime of your customers, and say so.
-3. **Acquisition cost (CAC):** the cost to win this account: channel spend,
-   rep time, gifts, travel.
+3. **Acquisition cost (CAC):** the cost to win this account, if I gave it.
+   Otherwise the number of touches before close.
 
 Show the three numbers in a table, one row per won deal.
 
 ## Step 3. Pick the 10X group
 
-Rank the won deals on **LTV ÷ CAC** and on **velocity**. The 10X group is
+Rank the won deals on **LTV ÷ CAC** (or LTV ÷ touches) and on **velocity**. The 10X group is
 the top slice on both: high LTV for the cost, and fast. Usually the top 10
 to 20 percent.
 
@@ -53,7 +55,8 @@ Name the rule you used and list the accounts. If a deal is high on one and
 low on the other, list it apart as "almost".
 
 If there are fewer than about ten won deals, say the sample is small and
-treat what follows as hypotheses.
+treat what follows as hypotheses. Use a closer number too: pilots that
+converted, trials actually in use.
 
 ## Step 4. What the 10X had in common before they bought
 
@@ -93,6 +96,9 @@ the list". Add the date and "source: closed deals".
 
 - Count before you interpret. Numbers first, interviews second.
 - When reading call transcripts, count only what the customer raised
-  unprompted. Tag each line as seller or customer.
+  unprompted. Tag each line as seller or customer; labels in transcripts
+  are often wrong, so tag by what was said.
 - Do not write a trait into `icp.md` that rests on one deal.
+- Re-run it each month on new closed deals. Propose changes to `icp.md`,
+  do not rewrite it.
 - Next: `find-pain-signal`.

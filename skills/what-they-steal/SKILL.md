@@ -16,6 +16,13 @@ Two examples of the answer:
 - A pool-cleaning software company knew what every pool company in a zip
   code charged.
 
+## Workshop mode (default)
+
+Read `./gtm-context/icp.md` and `positioning.md`. Read any other file only
+if it exists. Never stop for a missing file: ask me at most 3 questions in
+one message, then go on. Never guess a fact. In the workshop, do the small
+version (noted in each step); the full version is homework.
+
 ## Step 1. Read
 
 1. `./gtm-context/icp.md`: the segment and the pain signal.
