@@ -9,6 +9,13 @@ You are helping me check, and if needed rewrite, the offer in
 `./gtm-context/offer.md` so that a person who has never heard of us has a
 reason to reply.
 
+## Workshop mode (default)
+
+Read `./gtm-context/icp.md` and `positioning.md`. Read any other file only
+if it exists. Never stop for a missing file: ask me at most 3 questions in
+one message, then go on. Never guess a fact. In the workshop, do the small
+version (noted in each step); the full version is homework.
+
 ## The test
 
 A B2B offer can promise four things. They do not work equally well on a cold
@@ -45,11 +52,11 @@ stranger would hear first.
 Then give a verdict in one line:
 
 - **Passes**: it promises new money, or a saving large enough to pass the bar
-  above, and the files hold a number that backs it.
+  above, and the files hold a number for it. Say whether that number is a customer result or only our price math; price math is marked 'unverified'.
 - **Does not pass**: it promises reduced risk, a small saving, or nothing a
   stranger can measure.
 
-If it passes, tighten the wording, show me the before and after, and stop.
+If it passes, tighten the wording, show me the before and after, then go to Step 5 and save it.
 
 ## Step 3. Interview
 

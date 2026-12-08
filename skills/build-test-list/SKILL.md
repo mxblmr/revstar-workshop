@@ -15,17 +15,28 @@ later, once the list is worth paying for.
 
 Two examples of the kind of creativity we want:
 
-- **Meo Health** sells biofeedback to neurology clinics. The first list came
-  from a neurology association's member directory: everyone in it treats the
-  brain, and nobody had to buy a filter for it.
+- **A company selling to independent firms that bill clients directly**
+  (Meo Health, in its case clinics) pulled a free government file where
+  each firm declared it does not work through the big payer in its market.
+  The buyers proved the behaviour by their own filing, and nobody else in
+  the market pulled from it.
 - **A software startup** selling to small businesses pulled every business
   that had just changed owner, from a public registry of business transfers.
   A new owner changes things fast, above all when the business still runs on
   old systems. The change of owner was the reason to reach out.
 
-An association is one idea. Ownership changes, licences, permits,
-inspections, events and job posts are others. The right one depends on the
+The pattern: a public place where buyers declare, by their own action, the
+trait you need. An association is one idea. Ownership changes, licences,
+permits, government filings, inspections, events, job posts and tech used
+on their website are others. The right one depends on the
 business.
+
+## Workshop mode (default)
+
+Read `./gtm-context/icp.md` and `positioning.md`. Read any other file only
+if it exists. Never stop for a missing file: ask me at most 3 questions in
+one message, then go on. Never guess a fact. In the workshop, do the small
+version (noted in each step); the full version is homework.
 
 ## Step 1. Read
 
@@ -61,7 +72,7 @@ unverified", and show it to me before going on.
 
 ## Step 3. Ten places to look
 
-Propose 10 places where a group of these buyers can be pulled by name. Mix
+Propose 10 places where a group of these buyers can be pulled by name (workshop: 5, one line each; details for the top 3 only). Mix
 the obvious with the creative. Think across:
 
 | Kind of place | What it can reveal |
@@ -101,6 +112,9 @@ will reply to [offer] because [reason]." One hypothesis per list.
 Narrow the source to about 3,000 accounts with 6 to 8 filters. Be creative,
 not impossible. Every filter must be checkable from a field in the source or
 from a free public page, with no enrichment.
+
+The first filter always removes who `icp.md` says to keep off the list.
+Mark every count 'estimate' unless a tool ran it.
 
 Good filters read a trait from outside:
 

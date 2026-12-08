@@ -20,7 +20,7 @@ yes.
 
 | Skill | What you get |
 |---|---|
-| `build-context-layer` | `icp.md` and `positioning.md`, drafted from your closed deals, docs and calls, then an interview |
+| `build-context-layer` | asks what you have, then the Basic folder (seven files and an index) or the Advanced one, drafted from your deals, billing, calls and docs, then an interview |
 | `test-the-layer` | the same task with and without the files, and the top gap to fix |
 | `gap-interview` | what is missing or vague in the files, asked one question at a time |
 
@@ -62,7 +62,7 @@ Basic, when you do not have enough context yet:
 |---|---|
 | `build-test-list` | a creative source for about 3,000 accounts, 6 to 8 filters, no enrichment yet |
 | `reframe-offer` | an offer that makes one of the four B2B promises |
-| `write-cold-email` | the first email, best practice: a fixed skeleton, blanks filled per account, and the phone opener |
+| `write-message` | one message written once (fixed skeleton, blanks per account), spun into your channel: cold call script, email, LinkedIn, letter |
 
 Advanced, once you have learned:
 

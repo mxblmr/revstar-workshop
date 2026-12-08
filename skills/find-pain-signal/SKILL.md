@@ -9,10 +9,17 @@ Title, size and industry are filters anyone can buy, and competitors send on
 them too. A pain signal is something an account could not have unless it
 lives with the problem we solve.
 
-Example: selling a headache treatment to "neurologists" is a title. A
-headache-specialty certification is a pain signal: nobody holds it without
-treating headaches all day. It came from a public directory, not from a
-sales database.
+Example: selling payroll software to "HR managers at 50 to 200 employees"
+is a title and a size. A company with job posts open in three or more US
+states is a pain signal: nobody has that unless they now run payroll across
+state lines. It comes from public job boards, not from a sales database.
+
+## Workshop mode (default)
+
+Read `./gtm-context/icp.md` and `positioning.md`. Read any other file only
+if it exists. Never stop for a missing file: ask me at most 3 questions in
+one message, then go on. Never guess a fact. In the workshop, do the small
+version (noted in each step); the full version is homework.
 
 ## Step 1. Read
 
