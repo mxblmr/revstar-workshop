@@ -15,18 +15,32 @@ later, once the list is worth paying for.
 
 Two examples of the kind of creativity we want:
 
-- **A company selling to independent firms that bill clients directly**
-  (Meo Health, in its case clinics) pulled a free government file where
-  each firm declared it does not work through the big payer in its market.
-  The buyers proved the behaviour by their own filing, and nobody else in
-  the market pulled from it.
+- **Meo Health** sells home biofeedback that clinics resell to cash-pay
+  patients. Its fastest closers already believed in the method and did not
+  depend on insurance. The list came from Medicare's public opt-out file:
+  every doctor on it filed that they do not take Medicare, so they are
+  cash-pay by their own filing. Free, and nobody else in the market pulls
+  from it.
 - **A software startup** selling to small businesses pulled every business
   that had just changed owner, from a public registry of business transfers.
   A new owner changes things fast, above all when the business still runs on
   old systems. The change of owner was the reason to reach out.
 
 The pattern: a public place where buyers declare, by their own action, the
-trait you need. An association is one idea. Ownership changes, licences,
+trait you need. Look for behaviours, not titles. Read them from your own
+`icp.md` (who closed fastest, and what was true of them before), then ask
+where that behaviour leaves a public trace. Behaviours that often predict a
+fast yes:
+
+- **They already believe in the method.** They write, post or speak about
+  it (Meo: doctors blogging about HRV research).
+- **They opted out of the old way.** They left a system, a payer or a
+  vendor on the record (Meo: the Medicare opt-out file).
+- **They already pay for something next to you.** A tool, a certification
+  or a service your buyer buys first.
+- **They just went through a change.** A new owner, a move, a new office, a
+  new rule.
+- **They invest to learn.** Events, courses, certifications in your field. An association is one idea. Ownership changes, licences,
 permits, government filings, inspections, events, job posts and tech used
 on their website are others. The right one depends on the
 business.
